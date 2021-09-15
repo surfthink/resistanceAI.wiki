@@ -40,9 +40,31 @@ m - number of missions
 v - number of attempts to pick a team
 x - execution phase (always one per mission
 
-I still dont properly understand this. 
+## Literature Review
 
-I am up to page 10.
+*Modern board games* have complications over classic board games:
+- variable initial setup
+- non-deterministic elements (this is the only one not in The Resistance) 
+- imperfect info
+- more than one opponent
+
+These complications prevent typical tree searches or just playing the same set of opening moves each time. 
+
+Monte-Carlo Tree Search is a technique which constructs and learns to exploit a game tree during play wih random exploration weighted by past successes and failures had been applied to Catan. Go was the first place to implement it. Also the only AI which was competitive against human opponents. 
+
+Poker is interesting because of the Opponent Modelling, which uses statistical information to identify opponents' strategies and even predict their hands.
+
+# Monte-Carlo Methods
+
+Categorises approaches and algorithms which can be used to obtain estimations and predictions for scientific and mathematical problems that may be infeasible, or even impossible to solve analytically or exhaustively. 
+
+Their defining feature is the use of repeated random sampling of a distribution, which may be, for example, a probability distribution, the domain of a function, or some more abstract representation of data such as a two dimensional graph.
+
+It do look like the monte carlo tree search is going to be the way to go. 
+
+
+
+
 
 
 
