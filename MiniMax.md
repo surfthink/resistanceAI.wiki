@@ -11,6 +11,8 @@ Most games played by AI are perfect information zero sum games. There is no win-
 
 Zero sum game has two players: **MAX and MIN**
 
+MIN wants the minimum minimax value, and MAX wants the maximum minimax value. (since the minimax value is already the max possible utility of that state assuming that MIN plays optimally. )
+
 MAX moves first, then the players take turns. Points awarded to winner.
 MAX wants to find the series of actions that lead him to win. MIN wants to stop this. 
 MAX must have a conditional plan and know how to respond to MIN's possible move.
