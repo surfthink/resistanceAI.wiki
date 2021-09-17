@@ -11,7 +11,16 @@ Greedy algorithms build up the solution bit by bit by making the locally optimal
 
 # Approximation algorithms
 
-Approximation algorithms focus on returning good solutions but not necessarily the best ones. 
+Approximation algorithm is an algorithm that produces solutions to NP-hard problems (with no guarantee that the solutions are optimal).
+
+## Performance
+The performance of approx. alg. A on a given problem instane I is described by:
+
+A(I)/OPT(I) where OPT is the optimal solution (or some known bound for the solution)
+
+Approximation algorithms focus on returning good solutions but not necessarily the best ones.
+
+
 
 # Gradient-based search algorithms
 
