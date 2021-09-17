@@ -24,7 +24,12 @@ Another way to do it would be go set up a table and compute all of the values in
 
 This is what they do with the lowest common sub-sequence and 0-1 knapsack problem in the lectures.
 
-Why was the dynamic solution to the 01 knapsack problem not polynomial time? Is it because it depends on the total weight of the bag?
+Why was the dynamic solution to the 01 knapsack problem not polynomial time? Is it not an NP-hard problem? 
+Is the complexity polynomial? 
+
+With big O what is n? (the size of the input) What is w? (the maximum weight) What is the size of w as an input? log(w).. The table grows exponentially as w grows.
+
+
 
 
 
