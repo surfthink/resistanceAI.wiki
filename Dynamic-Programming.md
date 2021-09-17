@@ -9,6 +9,7 @@ One way to apply memorisation would be to maintain a table of applications that 
 Dynamic programming applies this principle in a cleverer way, if we know what applications have to evaluated then we can order them in such a way that repetition is avoided and no checking is required. 
 
 Fibonacci example
+
 **Recursive**
 fib(k) = fib(k-1) + fib(k-2) if k>1, else =1 if k <=1.
 
