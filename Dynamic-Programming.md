@@ -16,15 +16,17 @@ fib(k) = fib(k-1) + fib(k-2) if k>1, else =1 if k <=1.
 **Dynamic Programming**
 fib(k) = d_fib(k,1,1)
 
+def d_fib(k,x,y)
+if k=0 return 1
+else return d_fib(k-1, y, x+y)
+
 Another way to do it would be go set up a table and compute all of the values in the table in such a way that the newly calculated values only depend on other previously already calculated values in the table. 
 
 This is what they do with the lowest common sub-sequence and 0-1 knapsack problem in the lectures.
 
 Why was the dynamic solution to the 01 knapsack problem not polynomial time? Is it because it depends on the total weight of the bag?
 
-def d_fib(k,x,y)
-if k=0 return 1
-else return d_fib(k-1, y, x+y)
+
 
 
 
