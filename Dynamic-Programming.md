@@ -11,6 +11,7 @@ Dynamic programming applies this principle in a cleverer way, if we know what ap
 Fibonacci example
 **Recursive**
 fib(k) = fib(k-1) + fib(k-2) if k>1, else =1 if k <=1.
+
 **Dynamic Programming**
 fib(k) = d_fib(k,1,1)
 
