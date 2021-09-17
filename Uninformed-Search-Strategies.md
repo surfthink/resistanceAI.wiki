@@ -41,16 +41,40 @@ Its basically start somewhere, pop off the stack the neightbor that has the shor
 
 # Depth first search 
 
-- not systematic so can be screwed in infinite search spaces (never reaches the bottom) 
+Always expands the deepest node in the frontier first. 
+
+- not systematic so can be screwed in infinite search spaces (never reaches the bottom)
+- it will waste time on nodes its already seen before.  
 
 Advantages
+- good for problems where a tree-like search is feasible, DFS has much smaller memory needs. This is because we dont keep a table of all the reached nodes, and the frontier is small. 
 
 
 ## Depth limited
 
+Used to stop the depth-first search from wandering down an infinite path. We supply a depth l and treat all nodes at depth l as if they dont have any successors. Time complexity is O(b^l) and space is O(bl)
+
+If we make a poor choice of l then the algorithm will fail to reach the solution, making it incomplete again. 
+
+Sometimes you can use information from the question to pick l. For example if the diameter of a graph of cities (the longest distance from one part of the graph to another part) is 9 then the max depth to look for the shortest path from city a to city b is 9.
+
+
+
 ## Iterative deepening search 
 
+Just repeated depth limited searches where l is increased if the depth limited search with depth l finds nothing. 
+
+In general iterative deepening is the preferred uninformed search method when the search state is larger than can fit in memory and the depth of the solution is not known. 
+
 # Bidirectional Search
+
+So far we have started at an initial state and can reach any one of multiple possible goal states. 
+
+We could do a bidirectional search instead... start at the inital and work forwards but also at the goal state(s) and work backwards and hope that the two searches meet each other. 
+
+The motivation is b^d/2 + b^d/2 is much less than b^d.
+
+Need to keep track of at least two frontiers and two tables of reached states, and need to be able to reason backwards. 
 
 
 
