@@ -13,13 +13,19 @@ What is our search space?
 - The amount of time it too to get there.
 - The location of the torch. 
 
+What is out state space?
+- Denote B as the set of all people who on the wrong side of the bridge plus whether or not this side as the torch, and R as the set of people who are on the right side of the bridge and whether or not this side has the torch. 
+- The initial state is when B={a,b,c,d,e,torch}, R={}
+- The goal state is B = {} and R = {a,b,c,d,e,torch}
+
 What is the neighbourhood relation? 
+- The neighbourhood of states is defined by the possible actions from any given state. The allowed actions are to move 1 or 2 people, with the torch from one side of the bridge to the other. 
 
 What search strategies should we use? 
 1. Could use brute force and just go through every possibility (since the state space is small)
-2. Bidirectional search (breadth first search from both ends) 
-3. Uniform cost search ( this is good because the question is whether or not we can do it under 15 minutes)
-4. Depth limited search, where you cut off the search as soon as you get above 15 mins
+2. Bidirectional search (breadth first search from both ends).  
+3. Uniform cost search ( this is good because the question is whether or not we can do it under 15 minutes). Con takes too much memory (queue)
+4. Depth limited search, where you cut off the search as soon as you get above 15 mins. This is the best one because it is pretty. (stack)
 
 5. A* search
 - heuristic:
