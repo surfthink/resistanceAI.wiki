@@ -14,6 +14,14 @@ A computational problem x is in the class **P** if there is a deterministic algo
 A computational problem x is in the class NP if there is a non-deterministic algorithm that solves x and that runs in polynomial time ..O(n^k)
 - non-deterministic polynomial-time problems, often called infeasible or intractable.
 These algorithms require some luck to work efficiently. 
+**It is easy to verify whether or not a solution is correct**
+
+### NP-Hard
+Stands for "non-deterministic polynomial acceptable problems". 
+
+**It is difficult to find the solutions to these problems.**
+
+It is suspected that there are no polynomial-time algorithms for NP-Hard problems, but that has not been proven. 
 
 ### NP-Complete
 A problem is NP-Complete when: 
@@ -22,8 +30,10 @@ A problem is NP-Complete when:
 
 NP-Complete stands for "**nondeterministic polynomial-time complete**"
 
-### NP-Hard
-Stands for "non-deterministic polynomial acceptable problems". It is suspected that there are no polynomial-time algorithms for NP-Hard problems, but that has not been proven. 
+![1024px-P_np_np-complete_np-hard svg](https://user-images.githubusercontent.com/57079653/134446449-12572086-9f22-458c-a876-ca2ce1a8728b.png)
+
+
+
 
 Travelling salesman is NP-Hard.
 
