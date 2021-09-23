@@ -116,7 +116,56 @@ We can think about the solution state space as a state space graph with neighbou
 Gradient-based search algorithms take known solutions and try to improve them. (slow but can be useful coz they work in tough situations).
 These are versions of iterative improvement.
 
-###
+
+### Hill Climbing
+- Calculate the neighbours to T and then move to the first one with a lower cost than T.
+- Process terminates when it is at a T that has no neighbours of lower cost. (if we use the 2 opt neighbour relation from before then this point is 2-optimal)
+
+### Greedy iterative improvement
+- Instead of just going to the first neightbour that has a lower cost then the current solution, look at all neighbours and go to the best of those.
+
+The above two search strategies will run into local optimum which are states that have a lower cost than its neighbours, but this does not mean its at the global optimum.
+
+There are many techniques that try to avoid local optima
+
+Do these techniques keep track of the best visited solution so far?
+
+### Simulated annealing
+
+Builds on  hill climbing
+1. randomly generate a neighbour of T called T'
+2. if the cost(T') <= cost(T) accept it and move there.
+   else if the cost(T]) > cost(T) accept it p% of the time.
+
+This means that some of the time you will do backwards moves and hopefully let you avoid getting stuck in local optima. Its much more random though. 
+
+You must make it so that p gradually decreases as time goes on so that you do gradually approach some max. 
+
+### Tabu (Taboo) search 
+
+Builds on greedy iterative improvement.
+Maintain a tabu list of the h last vertices that have been visited, and at each iteration: 
+1. Select the best possible neighbour of T.
+2. If that neighbour is not on the tabu list then go there and update the list. (you are allowed to take backwards steps) 
+
+Good because it frees the search into other parts of the search space. 
+
+HOWEVER its is expensive and tricky to implement. h is highly problem specific.
+
+### Genetic Algorithms
+
+GAs maintain a population of solutions that are distributed across the search space, (so that a local optima cannot trap them all)
+At each generation (iteration) the population size of n is used to create n new solutions and the best n of these survives into the next generation.
+
+
+
+
+
+
+
+
+
+
 
 
 
